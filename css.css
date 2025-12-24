@@ -1,0 +1,116 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+.quiz-app{
+    width: 800px;
+    margin: 20px auto;
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 6px;
+}
+.quiz-app .quiz-info{
+    display: flex;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    text-transform: capitalize;
+}
+.quiz-app .quiz-info .category{
+    flex: 1;
+    font-weight: bold;
+}
+.quiz-app .quiz-info .category span{
+    color: #009688;
+}
+.quiz-app .quiz-info .count{
+    flex: 1;
+    text-align: right;
+    font-weight: bold;
+}
+.quiz-app .quiz-title h2{
+    margin: 0;
+}
+.quiz-app .quiz-title{
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 6px 6px 0 0;
+}
+.quiz-app .answer-area{
+    background-color: #fff;
+    padding: 0 15px 15px;
+    border-radius: 0 0 6px 6px;
+}
+.quiz-app .answer-area .answer{
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+.quiz-app .answer-area .answer:not(:last-child){
+    border-bottom: 1px solid #dfdfdf;
+}
+.quiz-app .answer-area .answer input[type="radio"]:checked + label
+,.quiz-app .answer-area .answer label:hover{
+    color: #0075ff;
+}
+.quiz-app .answer-area .answer label{
+    cursor: pointer;
+    color: #777;
+    font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    top: -1px;
+    margin-left: 4px;
+    transition: .3s;
+}
+.quiz-app .submit{
+    background-color: #0075ff;
+    width: 100%;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 20px auto;
+    text-transform: capitalize;
+    outline: none;
+}
+.quiz-app .bullets{
+    background-color: white;
+    padding: 20px;
+    border-top: 1px solid #dfdfdf;
+    display: flex;
+    justify-content: space-between;
+}
+.quiz-app .bullets .spans{
+    display: flex;
+    gap: 5px;
+}
+.quiz-app .bullets .spans span{
+    background-color: #ddd;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.quiz-app .bullets .spans span.active{
+    background-color: #0075ff;
+}
+.quiz-app .result span{
+    font-weight: bold;
+}
+.quiz-app .result span.bad{
+    color: #dc0a0a;
+}
+.quiz-app .result span.good{
+    color: #009688;
+}
+.quiz-app .result span.perfect{
+    color: #0075ff;
+}
+.result{
+    text-transform: capitalize;
+}
